@@ -1,0 +1,6 @@
+*.env
+models
+ollama
+tailscale
+clickhouse/data
+openlit/data
